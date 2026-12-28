@@ -11,17 +11,17 @@ This guide walks through setting up a local VHDL simulation environment on **mac
 
 ### 1. Install VS Code and Homebrew
 
-1. Download and install [Visual Studio Code](https://visualstudio.com) (`.dmg`).
+1. Download and install [Visual Studio Code](https://code.visualstudio.com/download) (`.dmg`).
 2. Open VS Code and launch the integrated terminal (`Ctrl + ~` or **Terminal > New Terminal**).
 3. Install **Homebrew** (Apple Silicon Macs) by running:
    ```bash
-   /bin/bash -c "\$(curl -fsSL https://githubusercontent.com)"
+   /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
    ```
    > **Important:** After the script finishes, check the terminal output under **"Next steps"** and run the commands it provides to add `brew` to your `PATH`.
 
 ### 2. Install GHDL
 
-Because the official Homebrew cask for [GHDL](https://github.io) does not pass macOS Gatekeeper notarization, install it via the `open-tap` community repository:
+Because the official Homebrew cask for [GHDL](https://ghdl.github.io/ghdl/) does not pass macOS Gatekeeper notarization, install it via the `open-tap` community repository:
 
 ```bash
 brew tap open-tap/casks
@@ -32,7 +32,7 @@ brew install --cask open-tap/casks/ghdl
 Remove the macOS Gatekeeper quarantine flag from the installed binary so macOS allows it to execute:
 
 ```bash
-xattr -dr com.apple.quarantine "(realpath (which ghdl))"
+xattr -dr com.apple.quarantine "$(realpath $(which ghdl))"
 ```
 
 Verify the installation:
@@ -43,7 +43,7 @@ ghdl --version
 
 ### 3. Install Waveform Viewer
 
-* **Option A — GTKWave (Free & Open Source, Standalone App):** As recommended on the [GTKWave homepage](https://sourceforge.net), use the `randomplum` Homebrew tap for modern macOS compatibility:
+* **Option A — GTKWave (Free & Open Source, Standalone App):** As recommended on the [GTKWave homepage](https://gtkwave.sourceforge.net/), use the `randomplum` Homebrew tap for modern macOS compatibility:
   ```bash
   brew tap randomplum/gtkwave
   brew install --HEAD randomplum/gtkwave/gtkwave
@@ -57,13 +57,13 @@ ghdl --version
 
 ### 1. Install Visual Studio Code
 
-Open a terminal (`Ctrl + Alt + T`) and install [Visual Studio Code](https://visualstudio.com) via Snap (which automatically configures updates):
+Open a terminal (`Ctrl + Alt + T`) and install [Visual Studio Code](https://code.visualstudio.com/download) via Snap (which automatically configures updates):
 
 ```bash
 sudo snap install --classic code
 ```
 
-*(Alternatively, download the `.deb` package from the [VS Code download page](https://visualstudio.com) and run `sudo apt install ./code_*.deb`.)*
+*(Alternatively, download the `.deb` package from the [VS Code download page](https://code.visualstudio.com/download) and run `sudo apt install ./code_*.deb`.)*
 
 ### 2. Install GHDL and GTKWave
 
@@ -117,7 +117,7 @@ gtkwave -V
 
 ### 3. Connect Visual Studio Code to WSL
 
-1. Download and install [Visual Studio Code for Windows](https://visualstudio.com).
+1. Download and install [Visual Studio Code for Windows](https://code.visualstudio.com/download).
 2. Open VS Code on Windows, go to **Extensions** (`Ctrl + Shift + X`), search for **WSL** (by Microsoft), and click **Install**.
 3. Click the blue **Remote Window** button (`><`) in the bottom-left corner of VS Code and select **Connect to WSL** (or run `code .` directly from your Ubuntu terminal).
 
