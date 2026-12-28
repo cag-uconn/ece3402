@@ -1,4 +1,4 @@
-## ECE 3401 – Digital Systems Design / ECE 3402 – Computer Organization & Design
+## ECE 3402 / ECE 3401 – Computer Organization & Design
 **University of Connecticut** · Department of Electrical and Computer Engineering
 
 ## VHDL Development Setup (macOS, Ubuntu Linux, & Windows 10/11)
