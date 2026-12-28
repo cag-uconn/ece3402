@@ -1,7 +1,7 @@
-# ECE 3402 - Computer Organization Design / ECE 3401 - Digital Systems Design
-# University of Connecticut
+## ECE 3401 – Digital Systems Design / ECE 3402 – Computer Organization & Design
+**University of Connecticut** · Department of Electrical and Computer Engineering
 
-# VHDL Development Setup on macOS (VS Code, GHDL & Waveform Viewer)
+## VHDL Development Setup on macOS
 
 This guide walks through setting up a local VHDL simulation environment on macOS using **Visual Studio Code**, **GHDL**, and either **GTKWave** or **WaveTrace**.
 
@@ -43,7 +43,7 @@ ghdl --version
 
 ---
 
-## 3. Install a Waveform Viewer (Choose One)
+## 3. Install Waveform Viewer
 
 ### Option A: GTKWave (Free & Open Source, Standalone App)
 As recommended on the [GTKWave homepage](https://gtkwave.sourceforge.net/), use the `randomplum` Homebrew tap for modern macOS compatibility:
