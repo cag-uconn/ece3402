@@ -13,7 +13,7 @@ This guide walks through setting up a local VHDL simulation environment on macOS
 2. Open VS Code and launch the integrated terminal (`Ctrl + ~` or **Terminal > New Terminal**).
 3. Install **Homebrew** by running the following command:
    ```bash
-   /bin/bash -c "\$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
+   /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
    ```
    > **Important:** After the script finishes, check the terminal output under **"Next steps"** and run the commands it provides to add `brew` to your `PATH` (especially on Apple Silicon Macs).
 
@@ -32,7 +32,7 @@ brew install --cask open-tap/casks/ghdl
 Remove the macOS Gatekeeper quarantine flag from the installed binary so macOS allows it to execute:
 
 ```bash
-xattr -dr com.apple.quarantine "(realpath (which ghdl))"
+xattr -dr com.apple.quarantine "$(realpath $(which ghdl))"
 ```
 
 Verify the installation:
